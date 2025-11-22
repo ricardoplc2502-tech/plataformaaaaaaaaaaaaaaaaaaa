@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo Educação Financeira</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>💰 Jogo da Educação Financeira</h1>
+    <div class="info-bar">
+      <span id="levelDisplay">Nível: 1 - Casa</span>
+      <span id="scoreDisplay">Pontuação: 0</span>
+      <span id="coinsDisplay">Moedas: 0/5</span>
+    </div>
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+    <div class="instructions">
+      ⬅️ ➡️ Mover | ⬆️ Pular | Colete todas as moedas!
+    </div>
+    <div class="mobile-controls">
+      <button class="mobile-btn" id="btnLeft">⬅️</button>
+      <button class="mobile-btn" id="btnJump">⬆️</button>
+      <button class="mobile-btn" id="btnRight">➡️</button>
+    </div>
+  </div>
+
+  <div id="questionBox" class="hidden">
+    <h2>❓ Pergunta</h2>
+    <p id="questionText"></p>
+    <div id="answers"></div>
+  </div>
+
+  <div id="levelComplete" class="hidden">
+    <h2>🎉 Nível Completo!</h2>
+    <p id="levelMessage"></p>
+    <button id="nextLevelBtn">Próximo Nível →</button>
+  </div>
+
+  <div id="endScreen" class="hidden">
+    <h2>🏆 Parabéns!</h2>
+    <p id="finalMessage"></p>
+    <button onclick="location.reload()">🔄 Jogar Novamente</button>
+  </div>
+ <script type="module" src="script.js"></script>
+  
+</body>
+</html>
